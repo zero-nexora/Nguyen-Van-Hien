@@ -1,7 +1,7 @@
 // Iterative approach
 var sum_to_n_a = function (n) {
   let sum = 0;
-  for (const i = 1; i <= n; i++) {
+  for (let i = 1; i <= n; i++) {
     sum += i;
   }
   return sum;
